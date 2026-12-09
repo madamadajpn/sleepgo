@@ -1,0 +1,26 @@
+# Build output
+/target
+**/*.rs.bk
+
+# macOS / editors
+.DS_Store
+.idea/
+.vscode/
+*.swp
+
+# Local scratch files
+*.log
+/tmp/
+
+# Python caches (scripts/)
+__pycache__/
+*.pyc
+
+# GoLand data extracted locally by scripts/features/collect.py (not redistributed)
+/scripts/features/goland.json
+
+# Local AI assistant settings
+/.claude/
+
+# Personal Claude Code preferences
+/CLAUDE.local.md
