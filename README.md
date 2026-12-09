@@ -52,6 +52,9 @@ gopls's share.
   (⌥↩), split panes, Code Vision (usages, implementations, author).
 - **Code insight via gopls:** Go to Declaration/Implementation, Show Usages
   (⌥⌘F7), Rename, formatting, diagnostics, implementation gutter icons.
+- **Auto-import:** a package you use is imported as you type when only one package
+  has that name (`context.Background()` adds `"context"`); for ambiguous names such
+  as `rand`, ⌥↩ offers Import crypto/rand, math/rand, …
 - **Navigation:** Search Everywhere, Switcher (⌃Tab), Recent Files, bookmarks
   0–9, method up/down, Structure, navigation bar.
 - **Search:** Find/Replace in file and in files (⇧⌘F / ⇧⌘R) with scopes, masks
