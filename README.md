@@ -148,6 +148,23 @@ problems privately as described in [SECURITY.md](SECURITY.md). Everyone taking p
 follows the [Code of Conduct](CODE_OF_CONDUCT.md); changes per release are in
 [CHANGELOG.md](CHANGELOG.md).
 
+## Support SleepGo
+
+SleepGo is free and open source. If it's useful to you, a donation helps keep it
+going — thank you!
+
+**USDT on BNB Smart Chain (BEP20):**
+
+```text
+0xbaaFf28969a8a8271A1c3113263a0b1fd930C8ea
+```
+
+> Send only **USDT on the BEP20 (BNB Smart Chain) network** to this address. Tokens
+> sent on another network (ERC20, TRC20, …) or other coins can't be recovered.
+
+Not able to donate? Starring the repository, reporting bugs and sharing SleepGo
+help just as much.
+
 ## License
 
 SleepGo is dual-licensed under either of
