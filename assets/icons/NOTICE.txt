@@ -1,0 +1,4 @@
+Except for sleepgo_*.svg (SleepGo's own drawings), the SVG icons in this directory come from the IntelliJ Platform ("expui" icon set,
+as shipped in JetBrains IDEs and published in JetBrains/intellij-community).
+Copyright 2000-2025 JetBrains s.r.o. and contributors.
+Licensed under the Apache License, Version 2.0 (see LICENSE.txt). Unmodified.

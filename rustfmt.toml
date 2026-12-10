@@ -1,0 +1,3 @@
+# Long lines are the house style (see CONTRIBUTING.md); `cargo fmt` keeps them consistent.
+max_width = 160
+use_small_heuristics = "Max"

@@ -1,0 +1,110 @@
+{
+ "Structure": {
+  "jar": "plugins/platform-structureView-plugin/lib/platform-structureView-plugin.jar",
+  "factory": "com.intellij.ide.structureView.impl.StructureViewToolWindowFactory"
+ },
+ "Remote Host": {
+  "jar": "plugins/webDeployment/lib/webDeployment.jar",
+  "factory": "com.jetbrains.plugins.webDeployment.ui.WebServerToolWindowFactory"
+ },
+ "File Transfer": {
+  "jar": "plugins/webDeployment/lib/webDeployment.jar",
+  "factory": "com.jetbrains.plugins.webDeployment.ui.FileTransferToolWindowFactory"
+ },
+ "AIAssistant": {
+  "jar": "plugins/fullLine/lib/fullLine.jar",
+  "factory": "com.intellij.llmInstaller.AIAssistantToolWindowFactory"
+ },
+ "make": {
+  "jar": "plugins/makefile/lib/makefile.jar",
+  "factory": "com.jetbrains.lang.makefile.toolWindow.MakeToolWindowFactory"
+ },
+ "Database Changes": {
+  "jar": "plugins/DatabaseTools/lib/database-plugin.jar",
+  "factory": "com.intellij.database.pro.dataSource.srcStorage.DbSrcToolWindowFactory"
+ },
+ "Database": {
+  "jar": "plugins/DatabaseTools/lib/database-plugin.jar",
+  "factory": "com.intellij.database.DatabaseToolWindowFactory"
+ },
+ "Merge Requests": {
+  "jar": "plugins/vcs-gitlab/lib/intellij.vcs.gitlab.jar",
+  "factory": "org.jetbrains.plugins.gitlab.mergerequest.ui.toolwindow.GitLabToolWindowFactory"
+ },
+ "UI Theme Color Picker": {
+  "jar": "plugins/cwm-plugin/lib/frontend-split/frontend-split.jar",
+  "factory": "com.intellij.internal.inspector.themePicker.UiThemeColorPickerToolWindowFactory"
+ },
+ "Notifications": {
+  "jar": "plugins/cwm-plugin/lib/frontend-split/frontend-split.jar",
+  "factory": "com.intellij.notification.impl.NotificationsToolWindowFactory"
+ },
+ "Project": {
+  "jar": "plugins/cwm-plugin/lib/frontend-split/frontend-split.jar",
+  "factory": "com.intellij.ide.projectView.impl.ProjectViewToolWindowFactory"
+ },
+ "Problems View": {
+  "jar": "plugins/cwm-plugin/lib/frontend-split/frontend-split.jar",
+  "factory": "com.intellij.analysis.problemsView.toolWindow.ProblemsView"
+ },
+ "Terminal": {
+  "jar": "plugins/terminal/lib/terminal.jar",
+  "factory": "org.jetbrains.plugins.terminal.TerminalToolWindowFactory"
+ },
+ "EventQueue Watcher": {
+  "jar": "plugins/performanceTesting/lib/performanceTesting.jar",
+  "factory": "com.jetbrains.performancePlugin.ui.EventWatcherToolWindowFactory"
+ },
+ "TODO": {
+  "jar": "plugins/platform-todo-plugin/lib/platform-todo-plugin.jar",
+  "factory": "com.intellij.ide.todo.TodoToolWindowFactory"
+ },
+ "Go Optimization": {
+  "jar": "plugins/go-plugin/lib/go-plugin.jar",
+  "factory": "com.intellij.go.performance.GoOptimizationToolWindowFactory"
+ },
+ "Learn": {
+  "jar": "plugins/featuresTrainer/lib/featuresTrainer.jar",
+  "factory": "training.ui.LearnToolWindowFactory"
+ },
+ "Statistics Event Log": {
+  "jar": "plugins/dev/lib/dev.jar",
+  "factory": "com.intellij.platform.statistics.devkit.toolwindow.StatisticsEventLogToolWindowFactory"
+ },
+ "Commit_Guest": {
+  "jar": "plugins/platform-vcs-split-plugin/lib/platform-vcs-split-plugin.jar",
+  "factory": "com.intellij.platform.vcs.frontend.split.FrontendLocalChangesToolWindowFactory"
+ },
+ "Bookmarks": {
+  "jar": "plugins/platform-bookmarks-plugin/lib/platform-bookmarks-plugin.jar",
+  "factory": "com.intellij.ide.bookmark.ui.BookmarksViewFactory"
+ },
+ "Endpoints": {
+  "jar": "plugins/microservices-plugin/lib/microservices-plugin.jar",
+  "factory": "com.intellij.microservices.backend.flat.EndpointsToolWindowFactory"
+ },
+ "TypeScript": {
+  "jar": "plugins/javascript-plugin/lib/javascript-plugin.jar",
+  "factory": "com.intellij.lang.typescript.compiler.TypeScriptToolWindowFactory"
+ },
+ "Pull Requests": {
+  "jar": "plugins/vcs-github/lib/intellij.vcs.github.jar",
+  "factory": "org.jetbrains.plugins.github.pullrequest.ui.toolwindow.GHPRToolWindowFactory"
+ },
+ "Backup and Sync History": {
+  "jar": "lib/intellij.goland.jar",
+  "factory": "com.intellij.settingsSync.core.git.SettingsHistoryToolWindowFactory"
+ },
+ "Commit": {
+  "jar": "lib/intellij.goland.jar",
+  "factory": "com.intellij.openapi.vcs.changes.ui.CommitToolWindowFactory"
+ },
+ "Version Control": {
+  "jar": "lib/intellij.goland.jar",
+  "factory": "com.intellij.openapi.vcs.changes.ui.ChangeViewToolWindowFactory"
+ },
+ "Coverage": {
+  "jar": "lib/intellij.goland.jar",
+  "factory": "com.intellij.coverage.view.CoverageToolWindowFactory"
+ }
+}

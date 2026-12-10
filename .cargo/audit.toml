@@ -1,0 +1,6 @@
+# cargo-audit configuration (https://github.com/rustsec/rustsec/tree/main/cargo-audit).
+[advisories]
+# quick-xml 0.30 comes only through accesskit_unix → zbus_xml, which is compiled for
+# Linux, never for the macOS app (`cargo tree -i quick-xml@0.30.0` is empty on macOS).
+# Remove these when egui/accesskit move to quick-xml >= 0.41.
+ignore = ["RUSTSEC-2026-0194", "RUSTSEC-2026-0195"]

@@ -1,0 +1,47 @@
+name: Bug report
+description: Something doesn't work, or works differently from GoLand.
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What you did, what you expected and what happened instead.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Open a Go project
+        2. …
+    validations:
+      required: true
+  - type: textarea
+    id: goland
+    attributes:
+      label: How does GoLand behave?
+      description: Optional. If this is a difference from GoLand, describe or screenshot GoLand's behaviour.
+  - type: input
+    id: version
+    attributes:
+      label: SleepGo version or commit
+    validations:
+      required: true
+  - type: input
+    id: macos
+    attributes:
+      label: macOS version and Mac (Apple Silicon / Intel)
+    validations:
+      required: true
+  - type: input
+    id: tools
+    attributes:
+      label: Go and gopls versions
+      placeholder: go1.27.4, gopls v0.23.0
+  - type: textarea
+    id: extra
+    attributes:
+      label: Screenshots or logs
+      description: A screenshot of the SleepGo window helps. Please remove private code or data first.

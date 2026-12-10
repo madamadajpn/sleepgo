@@ -1,0 +1,11 @@
+SleepGo logo (assets/sleepgo.png, assets/sleepgo-256.png)
+
+The logo image was created by the SleepGo maintainer with the help of Google Gemini
+(an AI image generator) and is distributed with SleepGo under the same terms as the
+project (MIT OR Apache-2.0).
+
+The gopher in the logo is a derivative of the Go gopher, designed by Renee French
+and licensed under the Creative Commons Attribution 4.0 License
+(https://creativecommons.org/licenses/by/4.0/). Source: https://go.dev/blog/gopher
+
+SleepGo is not affiliated with or endorsed by the Go project or Google.

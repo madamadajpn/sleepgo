@@ -4,6 +4,9 @@
 
 # SleepGo
 
+[![CI](https://github.com/madamadajpn/sleepgo/actions/workflows/ci.yml/badge.svg)](https://github.com/madamadajpn/sleepgo/actions/workflows/ci.yml)
+[![License: MIT OR Apache-2.0](https://img.shields.io/badge/license-MIT%20OR%20Apache--2.0-blue.svg)](#license)
+
 A lightweight Go IDE for macOS, written from scratch in Rust with
 [egui](https://github.com/emilk/egui). SleepGo follows the day-to-day workflow,
 layout and default macOS keymap of JetBrains GoLand (New UI, "Islands" theme):
@@ -88,7 +91,7 @@ page installs the missing Go tools.
 ## Build from source
 
 ```bash
-git clone <repository-url> sleepgo
+git clone https://github.com/madamadajpn/sleepgo.git
 cd sleepgo
 cargo build --release
 ./target/release/sleepgo            # run without installing
@@ -130,6 +133,7 @@ fetch modules through your module proxy.
 ## Development
 
 ```bash
+cargo fmt --check                                    # rustfmt.toml: 160 columns
 cargo clippy --release --all-targets -- -D warnings  # must be warning-free
 cargo test --release                                 # fast tests (CI runs these)
 cargo test --release -- --include-ignored            # also gopls, Delve, shell and git tests
@@ -140,7 +144,9 @@ Contributions are welcome. Please read [CONTRIBUTING.md](CONTRIBUTING.md) first:
 match GoLand's behaviour by reading its shipped *data* (keymaps, message bundles,
 CSS), never its code, and don't bundle licensed assets. [CLAUDE.md](CLAUDE.md)
 describes the architecture (one file per subsystem in `src/`). Report security
-problems privately as described in [SECURITY.md](SECURITY.md).
+problems privately as described in [SECURITY.md](SECURITY.md). Everyone taking part
+follows the [Code of Conduct](CODE_OF_CONDUCT.md); changes per release are in
+[CHANGELOG.md](CHANGELOG.md).
 
 ## License
 

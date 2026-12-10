@@ -1,0 +1,8 @@
+<!-- SleepGo original icon. -->
+<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20">
+  <g stroke="#548AF7" fill="none" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="10" cy="10" r="7.6"/>
+    <ellipse cx="10" cy="10" rx="3.3" ry="7.6"/>
+    <path d="M2.6 7.4h14.8M2.6 12.6h14.8"/>
+  </g>
+</svg>

@@ -1,0 +1,22 @@
+name: Feature request
+description: A GoLand feature or improvement you'd like in SleepGo.
+labels: [enhancement]
+body:
+  - type: textarea
+    id: feature
+    attributes:
+      label: What would you like?
+      description: The feature, and the GoLand action or shortcut it corresponds to if any.
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why is it useful?
+  - type: checkboxes
+    id: checked
+    attributes:
+      label: Checks
+      options:
+        - label: I checked FEATURES.md and KNOWN_ISSUES.md
+          required: true
