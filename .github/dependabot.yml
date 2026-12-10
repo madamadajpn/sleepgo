@@ -7,6 +7,27 @@ updates:
     groups:
       cargo:
         patterns: ["*"]
+    # Breaking upgrades need code changes and are done by hand: skip new major
+    # versions, and new minor versions of 0.x crates (breaking in Cargo's semver).
+    ignore:
+      - dependency-name: "*"
+        update-types: ["version-update:semver-major"]
+      - dependency-name: "eframe"
+        update-types: ["version-update:semver-minor"]
+      - dependency-name: "muda"
+        update-types: ["version-update:semver-minor"]
+      - dependency-name: "portable-pty"
+        update-types: ["version-update:semver-minor"]
+      - dependency-name: "resvg"
+        update-types: ["version-update:semver-minor"]
+      - dependency-name: "rfd"
+        update-types: ["version-update:semver-minor"]
+      - dependency-name: "tree-sitter"
+        update-types: ["version-update:semver-minor"]
+      - dependency-name: "tree-sitter-go"
+        update-types: ["version-update:semver-minor"]
+      - dependency-name: "vt100"
+        update-types: ["version-update:semver-minor"]
   - package-ecosystem: github-actions
     directory: /
     schedule:
