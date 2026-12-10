@@ -146,7 +146,8 @@ CSS), never its code, and don't bundle licensed assets. [CLAUDE.md](CLAUDE.md)
 describes the architecture (one file per subsystem in `src/`). Report security
 problems privately as described in [SECURITY.md](SECURITY.md). Everyone taking part
 follows the [Code of Conduct](CODE_OF_CONDUCT.md); changes per release are in
-[CHANGELOG.md](CHANGELOG.md).
+[CHANGELOG.md](CHANGELOG.md), and accessibility support is described in
+[ACCESSIBILITY.md](ACCESSIBILITY.md).
 
 ## Support SleepGo
 
