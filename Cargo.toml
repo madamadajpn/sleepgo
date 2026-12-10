@@ -13,7 +13,8 @@ publish = false
 
 [dependencies]
 eframe = "0.31"
-muda = "0.17"
+# The default features (gtk, libxdo) are for Linux only; SleepGo uses the macOS menu.
+muda = { version = "0.17", default-features = false }
 portable-pty = "0.9"
 regex = "1"
 resvg = "0.45"
